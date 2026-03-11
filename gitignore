@@ -1,0 +1,129 @@
+# ============================================================
+#  Xclusive IT CRM — .gitignore
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 🔒 Sensitive / environment files — NEVER commit these
+# ------------------------------------------------------------
+config.php
+db.php
+.env
+.env.*
+*.env
+
+
+# ------------------------------------------------------------
+# 🗄️  Database — export kept locally, not in repo
+# ------------------------------------------------------------
+# Uncomment the line below if you do NOT want the SQL dump tracked.
+# Database exports can contain real user data — keep private.
+# Database/
+*.sql
+*.sqlite
+*.db
+
+
+# ------------------------------------------------------------
+# 📦 Node / npm
+# ------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+
+# ------------------------------------------------------------
+# 🔨 Gulp build output
+# ------------------------------------------------------------
+# Compiled CSS is generated from SCSS — no need to track both
+assets/css/style.css
+assets/css/style.css.map
+dist/
+build/
+
+
+# ------------------------------------------------------------
+# 🎨 SCSS / Sass cache
+# ------------------------------------------------------------
+.sass-cache/
+*.css.map
+
+
+# ------------------------------------------------------------
+# 🖥️  IDE & editor files
+# ------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+
+# ------------------------------------------------------------
+# 🍎 macOS
+# ------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+
+# ------------------------------------------------------------
+# 🪟 Windows
+# ------------------------------------------------------------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+
+# ------------------------------------------------------------
+# 🐧 Linux
+# ------------------------------------------------------------
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# ------------------------------------------------------------
+# 🐘 PHP
+# ------------------------------------------------------------
+# Composer (if added later)
+vendor/
+composer.lock
+
+# PHP error logs
+*.log
+error_log
+php_errors.log
+
+
+# ------------------------------------------------------------
+# 📁 Uploaded / user-generated files
+# ------------------------------------------------------------
+uploads/
+storage/
+public/uploads/
+
+
+# ------------------------------------------------------------
+# 🗜️  Archives & temp files
+# ------------------------------------------------------------
+*.zip
+*.tar.gz
+*.rar
+*.bak
+*.tmp
+*.temp
